@@ -1,6 +1,6 @@
 # Project Wiki
 
-This wiki provides an overview of the project's backend and frontend services
+This wiki provides an overview of the project's backend and frontend services.
 
 ## Backend Services:
 
