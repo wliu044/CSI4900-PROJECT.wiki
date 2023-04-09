@@ -1,51 +1,45 @@
-# Project Wiki
+# Report on CSI4900 Honor Project: Building a Node.js and Vue.js Based E-Commerce Application
 
-This wiki provides an overview of the project's backend and frontend services.
+## Introduction
+The objective of this project was to develop an e-commerce application using Node.js, Express.js, and Vue.js, with a MySQL database. The application consists of a front-end e-commerce store and a back-end data management interface. The front-end was built using Vue.js and Element-UI, while the back-end was built using Node.js and Express.js.
 
-## Backend Services:
+## Back-end Services
+The back-end services were built using Node.js and Express.js, and the database used was MySQL. The following services were implemented:
 
-### Overall Architecture:
+1. Database table design:
+   Eight tables were designed, including user information table, product data table, carousel table, user review table, product category table, shopping cart table, administrator information table (i.e., seller table), and product settlement table.
 
-The backend services are built using Node.js and Express.js, which are popular frameworks for building web applications. MySQL is used as the database management system to store and manage data.
+2. Session management:
+   Session management was used to save user login information and solve the problem of failed API request authentication.
 
-### Database Table Design:
+3. API interface:
+   The API interface was divided into two parts, including the front-end e-commerce store interface and the back-end data management interface.
 
-The database has eight tables that are designed to store different types of data, including user information, product data, carousel images, user comments, product categories, shopping cart information, seller information, and product settlement information. Each table is designed with specific fields to efficiently store and retrieve the relevant data.
+## Front-end Services
+The front-end services were built using Vue.js, Element-UI, and Electron.js for desktop application development. The following services were implemented:
 
-### User Login Information:
+1. API data requests:
+   Axios.js was used to make API data requests and perform request and response interception operations.
 
-To manage user login information, the session is used. The session helps to authenticate users and authorize their requests to access different parts of the application.
+2. Progress bar display:
+   NProgress.js was used to display the progress bar during API requests, which appears as a blue bar at the top of the page.
 
-### Interface Design:
+3. Global information storage:
+   Vuex was used to store global information, including shopping cart and user information.
 
-The application's interfaces are divided into two categories: front-end mall interfaces and back-end data management interfaces. The front-end interfaces are designed to be user-friendly and provide an enjoyable shopping experience, while the back-end interfaces are designed for data management and administration purposes.
+4. Page routing:
+   Vue-router was used to build the page routing for the application.
 
-## Frontend Services:
+5. Project compilation and packaging:
+   Webpack was used to compile and package the project for deployment.
 
-### Overall Architecture:
+6. Desktop application development:
+   Electron.js was used to compile the application for desktop application development, allowing the project to run outside of a web browser.
 
-The frontend of the application is built using Vue.js and Element-UI, which are popular front-end frameworks for building Single Page Applications (SPA). For the desktop application, Electron.js is used to provide a native-like experience.
+## Team Members
+- Stéphane Some (Professor)
+- Wei Liu (Student Number: 300005620)
+- Ruoyan Xu (Student Number: 300128046)
 
-### Interface Data Request and Response:
-
-Axios.js is used to make interface data requests, and request interception and response interception operations. It helps to streamline the process of making API calls and handling the returned data.
-
-### Display of Interface Request Progress:
-
-Nprogress.js is used to display the progress bar of the interface request, which helps users to know the status of the request and how long it might take to complete.
-
-### Global Information Storage:
-
-Vuex is used to store global information such as the shopping cart and user information. This helps to ensure that the application is scalable and that data is readily available when needed.
-
-### Page Routing:
-
-Vue-router is used to build page routing, which enables users to navigate between different pages of the application seamlessly.
-
-### Project Compilation and Packaging:
-
-Webpack is used for project compilation and packaging. Webpack helps to bundle all the required assets, including JavaScript, CSS, and images, into a single package that can be deployed to a server.
-
-### Desktop Compilation:
-
-Electron.js is used for desktop compilation. It enables the project to run outside of the browser, providing users with a native-like experience on their desktop devices.
+## Conclusion
+In conclusion, this project successfully developed an e-commerce application using Node.js, Express.js, and Vue.js, with a MySQL database. The application consists of a front-end e-commerce store and a back-end data management interface. The front-end was built using Vue.js and Element-UI, while the back-end was built using Node.js and Express.js. The project successfully implemented API data requests, session management, progress bar display, global information storage, page routing, and desktop application development.
