@@ -33,7 +33,6 @@
 ![image](https://user-images.githubusercontent.com/86115967/230770383-c1f1d1a4-63ed-4d01-848f-404af223aaf1.png)
 ![image](https://user-images.githubusercontent.com/86115967/230770416-ddb84dfc-b20f-480c-8bf6-87302ac86523.png)
 ![image](https://user-images.githubusercontent.com/86115967/230770446-9b373ca4-5b10-4a09-8760-f60e9970a71a.png)
-
 ## Personal Information Page
 - A page that displays the items in the shopping cart and the total cost
 - Functionality to enter and edit personal information (e.g. name, email, shipping address)
@@ -41,7 +40,7 @@
 - Functionality to review the order summary and place the order
 
 ![image](https://user-images.githubusercontent.com/86115967/230770513-ebd0bad2-ed73-4007-a5a3-d2ba5bc13c44.png)
-![image](https://user-images.githubusercontent.com/86115967/230770522-0c446ad8-f1c1-48ac-8072-0daaff9bf784
+![image](https://user-images.githubusercontent.com/86115967/230770522-0c446ad8-f1c1-48ac-8072-0daaff9bf784.png)
 ![image](https://user-images.githubusercontent.com/86115967/230770529-798badd4-5aef-4698-a187-179e75e2c113.png)
 
 ## Order History Page
