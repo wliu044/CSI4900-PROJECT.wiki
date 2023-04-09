@@ -1,0 +1,12 @@
+- `db`: This folder contains the database configuration and scripts for creating and managing the database.
+- `node_modules`: This folder contains all of the third-party dependencies for the project. These are installed using npm or yarn.
+- `public`: This folder contains static assets such as images, stylesheets, and client-side JavaScript files that are served by the server.
+- `routes`: This folder contains the server-side logic for handling HTTP requests and generating responses. Each route corresponds to a different URL endpoint in the application.
+- `src`: This folder contains the server-side code for the application, including the middleware, controllers, models, and other utilities.
+- `util`: This folder contains utility functions and modules that are used throughout the application.
+- `views`: This folder contains the server-side templates for rendering HTML pages that are served by the server.
+- `.babelrc`: This file contains the configuration options for Babel, a JavaScript compiler that converts modern JavaScript code into a compatible format for older browsers.
+- `main.js`: This file is the entry point for the server-side application. It imports and initializes the server and its dependencies.
+- `package.json`: This file contains metadata about the project, as well as the dependencies and scripts required to build and run the application.
+- `package-lock.json`: This file is generated automatically by npm and is used to ensure that the installed dependencies are consistent across different environments.
+- `web-shop.sql`: This file contains the SQL code for creating the database schema and tables used by the application.
