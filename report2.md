@@ -1,9 +1,19 @@
-# Report on CSI4900 Honor Project: Building a Node.js and Vue.js Based E-Commerce Application
+# CSI4900 Honor Project: Building a Node.js and Vue.js Based E-Commerce Application
+
+## Abstract
+
+This report describes the development of an e-commerce application using Node.js, Express.js, and Vue.js, with a MySQL database. The application consists of a front-end e-commerce store and a back-end data management interface. The front-end was built using Vue.js and Element-UI, while the back-end was built using Node.js and Express.js.
+
+The project aimed to create a robust and scalable e-commerce application with key features such as session management, API interfaces, and global information storage. The application is designed to be a single-page application (SPA) and can be compiled for desktop application development using Electron.js.
 
 ## Introduction
-The objective of this project was to develop an e-commerce application using Node.js, Express.js, and Vue.js, with a MySQL database. The application consists of a front-end e-commerce store and a back-end data management interface. The front-end was built using Vue.js and Element-UI, while the back-end was built using Node.js and Express.js.
 
-## Back-end Services
+The objective of this project was to develop an e-commerce application using Node.js, Express.js, and Vue.js, with a MySQL database. The development team consisted of Wei Liu and Ruoyan Xu, under the guidance of Professor Stéphane Some. The project aimed to create an e-commerce application with a robust and scalable architecture that would be easy to maintain and extend.
+
+## Methodology
+
+### Back-end Services
+
 The back-end services were built using Node.js and Express.js, and the database used was MySQL. The following services were implemented:
 
 1. Database table design:
@@ -15,7 +25,8 @@ The back-end services were built using Node.js and Express.js, and the database 
 3. API interface:
    The API interface was divided into two parts, including the front-end e-commerce store interface and the back-end data management interface.
 
-## Front-end Services
+### Front-end Services
+
 The front-end services were built using Vue.js, Element-UI, and Electron.js for desktop application development. The following services were implemented:
 
 1. API data requests:
@@ -36,10 +47,10 @@ The front-end services were built using Vue.js, Element-UI, and Electron.js for 
 6. Desktop application development:
    Electron.js was used to compile the application for desktop application development, allowing the project to run outside of a web browser.
 
-## Team Members
-- Stéphane Some (Professor)
-- Wei Liu (Student Number: 300005620)
-- Ruoyan Xu (Student Number: 300128046)
+## Results
+
+The e-commerce application was successfully developed and tested. The application consists of a front-end e-commerce store and a back-end data management interface. The front-end was built using Vue.js and Element-UI, while the back-end was built using Node.js and Express.js. The project successfully implemented API data requests, session management, progress bar display, global information storage, page routing, and desktop application development.
 
 ## Conclusion
-In conclusion, this project successfully developed an e-commerce application using Node.js, Express.js, and Vue.js, with a MySQL database. The application consists of a front-end e-commerce store and a back-end data management interface. The front-end was built using Vue.js and Element-UI, while the back-end was built using Node.js and Express.js. The project successfully implemented API data requests, session management, progress bar display, global information storage, page routing, and desktop application development.
+
+In conclusion, this project successfully developed an e-commerce application using Node.js, Express.js, and Vue.js, with a MySQL database. The application is designed to be a robust and scalable SPA with key features such as session management, API interfaces, and global information storage. The project was successfully completed by Wei Liu and Ruoyan Xu, under the guidance of Professor Stéphane Some. The application can be compiled for desktop application development using Electron.js and is ready for deployment.
