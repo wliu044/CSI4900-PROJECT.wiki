@@ -29,7 +29,7 @@
 - Functionality to update the quantity of items in the shopping cart
 - Functionality to remove items from the shopping cart
 - Functionality to proceed to checkout
-
+![image](https://user-images.githubusercontent.com/86115967/230771518-620f0f12-3c83-48c2-a10f-3400ec365cbc.png)
 ![image](https://user-images.githubusercontent.com/86115967/230770383-c1f1d1a4-63ed-4d01-848f-404af223aaf1.png)
 ![image](https://user-images.githubusercontent.com/86115967/230770416-ddb84dfc-b20f-480c-8bf6-87302ac86523.png)
 ![image](https://user-images.githubusercontent.com/86115967/230770446-9b373ca4-5b10-4a09-8760-f60e9970a71a.png)
