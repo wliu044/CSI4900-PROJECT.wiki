@@ -1,9 +1,10 @@
 # CSI4900 Honor Project: Building a Node.js and Vue.js Based E-Mall Application
+# Professor
+- Stéphane Some
+
 # Group Members
 - Wei Liu (Student Number: 300005620)
 - Ruo Yan Xu (Student Number: 300128046)
-# Professor
-- Stéphane Some
 
 ## Abstract
 
