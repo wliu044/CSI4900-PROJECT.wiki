@@ -1,0 +1,14 @@
+- `app`: This is the main file for the Vue.js application. It initializes the Vue.js instance and mounts it to the DOM.
+- `build`: This folder contains the configuration files for the build process, including settings for Webpack and other tools.
+- `config`: This folder contains the configuration files for the project, such as settings for the development and production environments.
+- `node_modules`: This folder contains all of the third-party dependencies for the project. These are installed using npm or yarn.
+- `src`: This folder contains the source code for the Vue.js application, including the components, templates, styles, and other assets.
+- `static`: This folder contains static assets such as images and fonts that are used in the application.
+- `.babelrc`: This file contains the configuration options for Babel, a JavaScript compiler that converts modern JavaScript code into a compatible format for older browsers.
+- `.editorconfig`: This file contains the settings for the code editor, such as indentation style and line endings.
+- `.gitignore`: This file tells Git which files and folders should be ignored when committing changes to the repository.
+- `postcssrc.js`: This file contains the configuration options for PostCSS, a tool for processing CSS.
+- `index.html`: This is the main HTML file for the application. It contains the markup that is rendered in the browser.
+- `main.js`: This file is the entry point for the application. It imports and initializes the Vue.js application and its dependencies.
+- `package.json`: This file contains metadata about the project, as well as the dependencies and scripts required to build and run the application.
+- `package-lock.json`: This file is generated automatically by npm and is used to ensure that the installed dependencies are consistent across different environments.
