@@ -24,20 +24,20 @@ The objective of this project was to develop an e-mall application using Node.js
 
 3. Open the database command line MysQL 8.0 Command LineClient, enter the password of your database and enter:
 
-show databases;
-ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
-FLUSH PRIVILEGES;
-SELECT user,host,plugin from mysql.user;
-use mall;
-set character_set_client = utf8;
-set character_set_server= utf8;
+* show databases;
+* ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
+* FLUSH PRIVILEGES;
+* SELECT user,host,plugin from mysql.user;
+* use mall;
+* set character_set_client = utf8;
+* set character_set_server= utf8;
 
 4. Without closing the command line, go to the web-server folder, open the properties of web shop.sql, click on security, copy your object name, then open the command line and type SOURCE the path you copied; (change the \ inside the path you copied to /).
 
 5. Go to the web-server\src directory and run the following command from the command line.
-npm install nodemon --save-dev
-npm install -g nodemon
-npm run dev
+* npm install nodemon --save-dev
+* npm install -g nodemon
+* npm run dev
 
 6. Go to web-client and start the command line, npm start
 
