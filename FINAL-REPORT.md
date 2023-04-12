@@ -16,8 +16,6 @@ The project aimed to create a robust and scalable e-mall application with key fe
 
 The objective of this project was to develop an e-mall application using Node.js, Express.js, and Vue.js, with a MySQL database. The development team consisted of Wei Liu and Ruoyan Xu, under the guidance of Professor Stéphane Some. The project aimed to create an e-mall application with a robust and scalable architecture that would be easy to maintain and extend.
 
-## Methodology
-
 ## Operation method
 
 1. Go to web-client, open package.json with notepad and set "server": "cd. /web-server && npm run dev" to "server": "cd ... /SERVER && npm run dev".
@@ -44,6 +42,7 @@ npm run dev
 
 The site is running successfully!
 
+## Methodology
 
 ### Back-end Services
 
