@@ -4,7 +4,7 @@
 
 # Group Members
 - Wei Liu (Student Number: 300005620)
-- Ruo Yan Xu (Student Number: 300128046)
+- Ruoyan Xu (Student Number: 300128046)
 
 ## Abstract
 
